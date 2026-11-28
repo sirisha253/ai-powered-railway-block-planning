@@ -221,7 +221,7 @@ npm --prefix frontend run build
 ## 📁 Repository Structure
 
 ```
-reddy513/
+Rail sync AI
 ├── backend/                      # NestJS 10 Backend Service
 │   ├── prisma/                   # Schema, migrations & corridor seed script
 │   ├── src/
